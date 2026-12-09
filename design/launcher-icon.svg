@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Playback timer ring</title>
+  <rect width="108" height="108" rx="24" fill="#406956"/>
+  <g transform="translate(54 54) scale(.945) translate(-54 -54)">
+    <path d="M82.7710 47.1524A30 30 0 1 1 62.3918 25.1368" fill="none" stroke="#E2EDCF" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M47 41.8Q47 38.7 49.7 40.3L68.6 51.8Q72 54 68.6 56.2L49.7 67.7Q47 69.3 47 66.2Z" fill="#E2EDCF"/>
+  </g>
+</svg>
