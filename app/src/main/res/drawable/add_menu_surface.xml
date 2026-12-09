@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/add_menu_surface"/>
+    <corners android:radius="14dp"/>
+    <padding android:top="5dp" android:bottom="5dp"/>
+</shape>

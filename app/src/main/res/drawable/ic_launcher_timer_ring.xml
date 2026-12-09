@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The adaptive mask shows the central 72dp. Match the proportions of the standalone icon. -->
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.63" android:scaleY="0.63">
+        <path android:pathData="M82.7710 47.1524A30 30 0 1 1 62.3918 25.1368" android:strokeColor="#E2EDCF"
+            android:strokeWidth="5.5" android:strokeLineCap="round"/>
+        <path android:pathData="M47 41.8Q47 38.7 49.7 40.3L68.6 51.8Q72 54 68.6 56.2L49.7 67.7Q47 69.3 47 66.2Z" android:fillColor="#E2EDCF"/>
+    </group>
+</vector>

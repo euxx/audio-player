@@ -1,0 +1,9 @@
+<resources>
+    <style name="AddMenuTheme">
+        <item name="android:popupMenuStyle">@style/AddMenuPopup</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+    </style>
+    <style name="AddMenuPopup" parent="@android:style/Widget.Material.PopupMenu">
+        <item name="android:popupBackground">@drawable/add_menu_surface</item>
+    </style>
+</resources>

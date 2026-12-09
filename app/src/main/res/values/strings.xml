@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Audio Player</string>
+    <string name="no_audio_yet">No audio yet</string>
+    <string name="switch_theme">Switch theme</string>
+    <string name="play">Play</string>
+    <string name="repeat_all">Repeat all</string>
+    <string name="playback_position">Playback position</string>
+    <string name="queue">Queue</string>
+    <string name="add_audio">Add audio</string>
+    <string name="sleep_timer">Sleep timer</string>
+    <string name="set_timer">Set</string>
+    <string name="minute_unit">min</string>
+    <string name="duration_minutes">Duration in minutes</string>
+    <string name="now_playing">Now playing</string>
+    <string name="remove">Remove</string>
+</resources>

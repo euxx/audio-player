@@ -1,0 +1,14 @@
+<resources>
+    <color name="page">#FAFBF6</color>
+    <color name="ink">#203029</color>
+    <color name="queue_title">@color/ink</color>
+    <color name="queue_heading">#616C65</color>
+    <color name="queue_secondary">#657669</color>
+    <color name="muted">#586A5D</color>
+    <color name="hero">#E3ECDF</color>
+    <color name="hero_ink">#213C2D</color>
+    <color name="accent">#345741</color>
+    <color name="play_surface">#C1D4C1</color>
+    <color name="divider">#DEE4DA</color>
+    <color name="add_menu_surface">@color/page</color>
+</resources>

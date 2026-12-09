@@ -1,0 +1,7 @@
+<resources>
+    <dimen name="queue_edge_fade_height">6dp</dimen>
+    <dimen name="queue_row_inset">10dp</dimen>
+    <dimen name="card_edge_spacing">16dp</dimen>
+    <dimen name="cover_size">40dp</dimen>
+    <dimen name="repeat_button_spacing">0dp</dimen>
+</resources>

@@ -1,0 +1,3 @@
+<resources>
+    <dimen name="repeat_button_spacing">8dp</dimen>
+</resources>
