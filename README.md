@@ -11,7 +11,7 @@
 ## Features
 
 - Opening the app starts playback and the sleep timer.
-- Your queue, playback controls, and sleep timer are all on one screen.
+- The queue, playback controls, and sleep timer are all on one screen.
 - Clean design and a lightweight native implementation.
 
 <img src="design/player-screenshot.png" width="320" alt="Audio Player playing Lakeside Waves, with the queue and sleep timer on one screen">
