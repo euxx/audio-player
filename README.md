@@ -2,7 +2,7 @@
 
 <p>
   <img src="design/launcher-icon.png" width="80" alt="Audio Player icon" align="left">
-  A simple audio player with a sleep timer.<br>
+  A simple, single-screen Android audio player with a sleep timer.<br>
   <a href="https://github.com/euxx/audio-player/releases/latest">Download APK</a>
 </p>
 
