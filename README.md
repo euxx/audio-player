@@ -16,6 +16,10 @@
 
 <img src="design/player-screenshot.png" width="320" alt="Audio Player playing Lakeside Waves, with the queue and sleep timer on one screen">
 
+## Background
+
+Every night before bed, I listen to a relaxing track to help me fall asleep. With Audio Player, I simply open the app, and it starts both playback and the sleep timer.
+
 ## License
 
 [MIT](LICENSE)
